@@ -14,7 +14,7 @@ catalog:
   "@google-cloud/firestore": "9.4.1"
   "@libpdf/core": "0.5.3"
   "@next/mdx": "^16.4.6"
-  "@playwright/test": "^1.65.1"
+  "@playwright/test": "^1.65.2"
   "@tailwindcss/postcss": "^4.3.5"
   "@types/node": "^24.19.2"
   "@types/react": "^19.3.0"
